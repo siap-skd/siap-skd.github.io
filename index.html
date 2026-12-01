@@ -136,6 +136,12 @@ h2{font-size:30px;line-height:1.2;margin:6px 0 10px;letter-spacing:-.02em}
 .dc .btn{width:100%}
 .dc ol{margin:14px 0 0;padding-left:20px;font-size:14px;color:var(--muted)}.dc li{margin:4px 0}.dc li b{color:var(--ink)}
 .note2{font-size:14px;color:var(--muted);margin:14px 2px 0}
+.btn.wa{background:#25D366;color:#073B1E;box-shadow:none;margin-top:6px}
+.mitra{display:flex;align-items:center;justify-content:space-between;gap:20px;background:linear-gradient(150deg,#8A2439,var(--brand-2));color:#fff;border-radius:24px;padding:26px}
+.mitra h2{color:#fff;margin:4px 0 8px}.mitra p{margin:0;opacity:.92;max-width:620px}.mitra .btn{flex:none}
+.help{display:flex;align-items:center;justify-content:space-between;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin-top:16px}
+.help b{display:block}.help span{color:var(--muted);font-size:14px}.help .btn{margin:0;flex:none}
+@media (max-width:860px){.mitra,.help{flex-direction:column;align-items:stretch}}
 /* faq */
 .faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:10px}
 .faq summary{cursor:pointer;font-weight:800;font-size:16px;list-style:none;display:flex;justify-content:space-between;gap:10px}
@@ -269,6 +275,7 @@ footer b{color:#fff}
             <img id="prev" alt="" hidden>
           </label>
         </div>
+        <label class="f"><span>Kode referal <em>(opsional)</em></span><input id="oRef" maxlength="20" autocapitalize="characters" autocomplete="off" spellcheck="false" placeholder="Contoh: RINA27" style="text-transform:uppercase"><small id="refInfo">Isi bila Anda mendapat kode dari mitra Siap SKD.</small></label>
         <label class="agree"><input type="checkbox" id="oSetuju"> <span>Saya sudah mentransfer <b>Rp75.000</b> dan data di atas benar.</span></label>
         <p class="omsg" id="oMsg" role="status"></p>
         <button class="btn dark" id="oGo" type="submit">Kirim Pesanan</button>
@@ -279,7 +286,17 @@ footer b{color:#fff}
       <h3>Pesanan diterima</h3>
       <p id="doneT"></p>
       <p class="small">Simpan nomor pesanan Anda. Admin akan menghubungi Anda melalui WhatsApp.</p>
+      <a class="btn wa" href="https://wa.me/628987195658?text=Halo%20Admin%20Siap%20SKD%2C%20saya%20sudah%20mengirim%20pesanan." target="_blank" rel="noopener">Hubungi Admin (0898-7195-658)</a>
     </div>
+  </div>
+</div></section>
+
+<section class="blk" id="mitra"><div class="wrap">
+  <div class="mitra">
+    <div><div class="eyebrow" style="color:var(--gold-2)">Program mitra</div>
+      <h2>Ajak teman, dapat komisi 20%</h2>
+      <p>Daftar sebagai mitra Siap SKD, bagikan kode referal Anda, dan dapatkan <b>Rp15.000</b> untuk setiap teman yang membeli dengan kode Anda. Komisi ditransfer setiap pekan.</p></div>
+    <a class="btn" href="mitra/">Daftar Jadi Mitra</a>
   </div>
 </div></section>
 
@@ -290,10 +307,12 @@ footer b{color:#fff}
   <details><summary>Apakah bisa dicoba dulu sebelum membeli?</summary><p>Bisa. Tanpa kode akses, aplikasi berjalan dalam mode pratinjau: Anda dapat membaca bagian awal setiap topik materi. Kode akses membuka seluruh materi, latihan per sesi, dan simulasi SKD.</p></details>
   <details><summary>Apakah perlu membayar lagi setiap bulan?</summary><p>Tidak. Harga Rp75.000 dibayar satu kali.</p></details>
   <details><summary>Aplikasi ini untuk HP apa?</summary><p>Aplikasi tersedia untuk HP Android. Materi dan latihan membutuhkan koneksi internet saat mengerjakan latihan dan simulasi.</p></details>
+  <details><summary>Bagaimana cara menjadi mitra dan mendapat komisi?</summary><p>Daftar di laman <a href="mitra/">Program Mitra</a>. Anda langsung mendapat kode referal. Setiap pembelian yang memakai kode Anda dan sudah terverifikasi memberi komisi Rp15.000 (20%), ditransfer setiap pekan ke rekening atau e-wallet Anda.</p></details>
   <details><summary>Satu kode akses untuk berapa orang?</summary><p>Satu kode akses untuk satu pengguna. Mohon tidak membagikan kode Anda kepada orang lain.</p></details>
+  <div class="help"><div><b>Ada pertanyaan atau kendala?</b><span>Hubungi admin Siap SKD melalui WhatsApp.</span></div><a class="btn wa" href="https://wa.me/628987195658?text=Halo%20Admin%20Siap%20SKD%2C%20saya%20ingin%20bertanya." target="_blank" rel="noopener">WhatsApp 0898-7195-658</a></div>
 </div></section>
 
-<footer><div class="wrap"><div><b>Siap SKD 2026</b><br>Materi &amp; Latihan CAT CPNS</div><div>Pelatihan Persiapan Tes CPNS 2026</div></div></footer>
+<footer><div class="wrap"><div><b>Siap SKD 2026</b><br>Materi &amp; Latihan CAT CPNS</div><div>Admin: <a href="https://wa.me/628987195658" target="_blank" rel="noopener" style="color:#fff">WhatsApp 0898-7195-658</a><br><a href="mitra/" style="color:#E8C170">Program Mitra</a></div></div></footer>
 <div class="float"><a class="btn dark" href="#pesan">Pesan Rp75.000 <s style="opacity:.6;font-weight:600;font-size:13px">Rp250.000</s></a></div>
 
 <script>
@@ -307,6 +326,22 @@ var ATAS_NAMA_BRI = 'a.n. Enden Suhila';     // nama pemilik rekening BRI
   if(ATAS_NAMA_BSI) $('anBsi').textContent=ATAS_NAMA_BSI;
   if(ATAS_NAMA_BRI) $('anBri').textContent=ATAS_NAMA_BRI;
   var FILE=null; // {mime, b64}
+  // Kode referal dari tautan mitra (?ref=KODE), diingat di perangkat ini
+  function lsGet(k){ try{return localStorage.getItem(k)||''}catch(e){return ''} } function lsSet(k,v){ try{localStorage.setItem(k,v)}catch(e){} }
+  var qRef=(new URLSearchParams(location.search).get('ref')||'').replace(/[^A-Za-z0-9]/g,'').toUpperCase();
+  if(qRef) lsSet('siapskd-ref',qRef);
+  var refAwal=qRef||lsGet('siapskd-ref');
+  function cekRef(){
+    var v=$('oRef').value.replace(/[^A-Za-z0-9]/g,'').toUpperCase(), info=$('refInfo');
+    if(!v){ info.textContent='Isi bila Anda mendapat kode dari mitra Siap SKD.'; info.style.color=''; return; }
+    info.textContent='Memeriksa kode…'; info.style.color='';
+    fetch(SERVER_URL,{method:'POST',body:JSON.stringify({action:'cekReferal',ref:v})}).then(function(r){return r.json()}).then(function(r){
+      if(r&&r.ok){ info.textContent='✓ Kode dari '+r.nama+' berlaku.'; info.style.color='#1F7A4D'; }
+      else { info.textContent='Kode referal tidak ditemukan. Periksa kembali atau kosongkan.'; info.style.color='#A12B2B'; }
+    }).catch(function(){ info.textContent=''; });
+  }
+  if(refAwal){ $('oRef').value=refAwal; setTimeout(cekRef,300); }
+  $('oRef').addEventListener('change',cekRef);
   function msg(t,info){ $('oMsg').textContent=t; $('oMsg').className='omsg'+(info?' info':''); }
   function kecilkan(file){ return new Promise(function(res,rej){
     var fr=new FileReader();
@@ -333,7 +368,7 @@ var ATAS_NAMA_BRI = 'a.n. Enden Suhila';     // nama pemilik rekening BRI
   $('ofm').onsubmit=function(e){
     e.preventDefault();
     var bank=(document.querySelector('input[name=oBank]:checked')||{}).value||'';
-    var d={ action:'pesan', nama:$('oNama').value.trim(), wa:$('oWa').value.replace(/\D/g,''), email:$('oEmail').value.trim(), bank:bank, pengirim:$('oPengirim').value.trim() };
+    var d={ action:'pesan', nama:$('oNama').value.trim(), wa:$('oWa').value.replace(/\D/g,''), email:$('oEmail').value.trim(), bank:bank, pengirim:$('oPengirim').value.trim(), ref:$('oRef').value.replace(/[^A-Za-z0-9]/g,'').toUpperCase() };
     if(d.nama.length<3) return msg('Nama lengkap wajib diisi.');
     if(d.wa.length<10) return msg('Nomor WhatsApp belum benar.');
     if(!bank) return msg('Pilih bank tujuan transfer.');
