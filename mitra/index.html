@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#7A1F33">
 <title>Program Mitra · Siap SKD 2026</title>
-<meta name="description" content="Daftar jadi mitra Siap SKD 2026 dan dapatkan komisi 20% (Rp15.000) untuk setiap pembelian dengan kode referal Anda. Komisi ditransfer setiap pekan.">
+<meta name="description" content="Program mitra khusus pengguna Siap SKD 2026: dapatkan komisi 20% (Rp15.000) untuk setiap pembelian dengan kode referal Anda. Komisi ditransfer setiap pekan.">
 <meta property="og:title" content="Jadi Mitra Siap SKD 2026 · Komisi 20%">
 <meta property="og:description" content="Bagikan kode referal Anda dan dapatkan Rp15.000 untuk setiap pembelian aplikasi Siap SKD 2026.">
 <meta property="og:image" content="../img/icon.png">
@@ -59,6 +59,7 @@ h2{font-size:28px;line-height:1.2;margin:6px 0 10px;letter-spacing:-.02em}
 .f input:focus,.f select:focus{border-color:var(--brand);background:#fff}
 .f small{color:var(--muted);font-size:12.5px}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.belum{background:var(--gold-soft);border:1px solid #EFDDB4;border-radius:14px;padding:12px 14px;font-size:14px;color:#6B4A10;margin:-8px 0 18px}.belum a{color:var(--brand);font-weight:800}
 .agree{display:flex;gap:10px;font-size:14px;align-items:flex-start;line-height:1.45}.agree input{margin-top:3px;width:18px;height:18px;accent-color:var(--brand);flex:none}
 .msg{margin:0;min-height:20px;font-size:13.5px;color:#A12B2B;text-align:center}.msg.info{color:var(--muted)}
 .cb .btn{width:100%}
@@ -97,8 +98,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div>
     <span class="badge">Program Mitra Siap SKD 2026</span>
     <h1>Bagikan kode Anda, <span>dapat komisi 20%</span></h1>
-    <p>Rekomendasikan aplikasi Siap SKD 2026 kepada teman, keluarga, atau grup belajar CPNS. Setiap pembelian dengan kode referal Anda memberi komisi yang ditransfer setiap pekan.</p>
-    <a class="btn" href="#daftar">Daftar Gratis Sekarang</a>
+    <p>Sudah merasakan manfaat Siap SKD 2026? Rekomendasikan kepada teman, keluarga, atau grup belajar CPNS. Setiap pembelian dengan kode referal Anda memberi komisi yang ditransfer setiap pekan. Program ini khusus untuk pengguna yang sudah membeli aplikasi.</p>
+    <a class="btn" href="#daftar">Daftar Jadi Mitra</a>
   </div>
   <div class="big"><small>Komisi untuk setiap pembelian</small><strong>Rp15.000</strong><span>20% dari harga Rp75.000</span></div>
 </div></header>
@@ -107,7 +108,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="eyebrow">Cara kerja</div>
   <h2>Tiga langkah menjadi mitra</h2>
   <div class="steps">
-    <div class="st"><b>Daftar gratis</b><p>Isi data diri dan rekening atau e-wallet untuk menerima komisi. Kode referal langsung muncul.</p></div>
+    <div class="st"><b>Daftar dengan kode akses</b><p>Masukkan kode akses aplikasi Anda, data diri, dan rekening atau e-wallet untuk menerima komisi. Kode referal langsung muncul.</p></div>
     <div class="st"><b>Bagikan kode dan tautan</b><p>Kirim tautan ajakan ke WhatsApp, grup belajar, atau media sosial. Kode otomatis terisi di formulir pemesanan.</p></div>
     <div class="st"><b>Terima komisi setiap pekan</b><p>Setiap pembelian yang terverifikasi lunas memberi Rp15.000. Komisi ditransfer setiap pekan.</p></div>
   </div>
@@ -121,15 +122,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section class="blk" id="daftar"><div class="wrap">
   <div class="eyebrow">Pendaftaran</div>
   <h2>Daftar jadi mitra</h2>
-  <p class="sub">Gratis, tanpa syarat harus membeli. Data rekening hanya dipakai untuk mentransfer komisi Anda.</p>
+  <p class="sub">Khusus pengguna yang sudah membeli Siap SKD 2026, karena rekomendasi terbaik datang dari orang yang sudah merasakan manfaatnya. Data rekening hanya dipakai untuk mentransfer komisi Anda.</p>
+  <div class="belum">Belum punya aplikasinya? <a href="../#unduh">Coba gratis</a> lalu <a href="../#pesan">beli kode akses</a> terlebih dahulu.</div>
   <div class="two">
     <div class="card">
       <form id="fm" novalidate>
         <div class="ch"><h3>Formulir mitra</h3><p>Kode referal langsung muncul setelah mendaftar.</p></div>
         <div class="cb">
+          <label class="f"><span>Kode akses aplikasi Anda</span><input id="mAkses" maxlength="20" autocapitalize="characters" autocomplete="off" spellcheck="false" placeholder="Contoh: SKD-K7M2QX" style="text-transform:uppercase"><small>Kode akses yang Anda terima setelah membeli Siap SKD.</small></label>
           <label class="f"><span>Nama lengkap</span><input id="mNama" autocomplete="name" maxlength="80" placeholder="Nama Anda"></label>
           <div class="row2">
-            <label class="f"><span>Nomor WhatsApp</span><input id="mWa" inputmode="tel" autocomplete="tel" maxlength="16" placeholder="08xxxxxxxxxx"></label>
+            <label class="f"><span>Nomor WhatsApp</span><input id="mWa" inputmode="tel" autocomplete="tel" maxlength="16" placeholder="Nomor saat membeli"></label>
             <label class="f"><span>Email <em>(opsional)</em></span><input id="mEmail" type="email" autocomplete="email" maxlength="100" placeholder="nama@email.com"></label>
           </div>
           <label class="f"><span>Terima komisi melalui</span>
@@ -179,7 +182,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="eyebrow">Ketentuan</div>
   <h2>Ketentuan program mitra</h2>
   <div class="terms"><ol>
-    <li>Pendaftaran mitra gratis dan tidak harus membeli aplikasi terlebih dahulu.</li>
+    <li>Program mitra khusus pengguna yang sudah membeli Siap SKD 2026. Pendaftaran memakai kode akses aplikasi yang aktif dan nomor WhatsApp yang sama dengan saat membeli. Pendaftaran tidak dipungut biaya.</li>
     <li>Komisi sebesar 20% dari harga aplikasi (saat ini Rp15.000 dari Rp75.000) untuk setiap pembelian yang mencantumkan kode referal Anda dan sudah diverifikasi lunas oleh admin.</li>
     <li>Komisi dihitung per pembelian dan ditransfer setiap pekan ke rekening atau e-wallet yang Anda daftarkan.</li>
     <li>Kode referal tidak berlaku untuk pembelian dengan nomor WhatsApp milik mitra sendiri.</li>
@@ -205,8 +208,9 @@ var SERVER_URL = 'https://script.google.com/macros/s/AKfycbzJBYsLu_eP4kBP0ktRfW_
   $('fm').onsubmit=function(e){
     e.preventDefault();
     var msg=$('mMsg'), btn=$('mGo');
-    var d={ action:'daftarMitra', nama:$('mNama').value.trim(), wa:$('mWa').value.replace(/\D/g,''), email:$('mEmail').value.trim(), bank:$('mBank').value, norek:$('mNorek').value.replace(/\D/g,''), atasNama:$('mAn').value.trim(), setuju:$('mSetuju').checked };
+    var d={ action:'daftarMitra', kodeAkses:$('mAkses').value.replace(/\s+/g,'').toUpperCase(), nama:$('mNama').value.trim(), wa:$('mWa').value.replace(/\D/g,''), email:$('mEmail').value.trim(), bank:$('mBank').value, norek:$('mNorek').value.replace(/\D/g,''), atasNama:$('mAn').value.trim(), setuju:$('mSetuju').checked };
     function err(t){ msg.className='msg'; msg.textContent=t; }
+    if(!d.kodeAkses) return err('Masukkan kode akses aplikasi Anda. Program mitra khusus pengguna yang sudah membeli.');
     if(d.nama.length<3) return err('Nama lengkap wajib diisi.');
     if(d.wa.length<10) return err('Nomor WhatsApp belum benar.');
     if(!d.bank) return err('Pilih bank atau e-wallet untuk menerima komisi.');
