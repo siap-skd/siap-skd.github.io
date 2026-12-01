@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simulasi CAT Buku Siap SKD 2026</title>
+<meta name="description" content="Simulasi CAT gratis untuk pembaca buku Siap SKD CPNS 2026: latihan per bab dan dua Try Out SKD.">
+<link rel="icon" href="../img/icon.png">
+<style>
+:root{--brand:#7A1F33;--brand-2:#56142A;--gold:#C9962B;--gold-2:#E8C170;--cream:#FBF1DC;--ink:#1F1A1C;--muted:#6B6266;--line:#E6DCD7;--card:#fff;--bg:#FAF6F3;--ok:#1E7B4F;--bad:#B3261E}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-user-select:none;user-select:none}
+header{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;padding:14px 16px;position:sticky;top:0;z-index:5}
+header .w{max-width:860px;margin:0 auto;display:flex;align-items:center;gap:12px}
+header img{width:36px;height:36px;border-radius:10px}
+header b{display:block;font-size:16px}
+header small{opacity:.85;font-size:12.5px}
+#timer{margin-left:auto;font-variant-numeric:tabular-nums;font-weight:800;background:rgba(255,255,255,.15);padding:6px 12px;border-radius:999px;display:none}
+main{max-width:860px;margin:0 auto;padding:18px 16px 60px}
+h1{font-size:22px;margin:4px 0 6px}
+h2{font-size:17px;margin:22px 0 10px;color:var(--brand)}
+.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+a.card,.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;text-decoration:none;color:inherit}
+a.card:hover{border-color:var(--gold)}
+.card b{display:block}
+.card small{color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:12px 18px;font:inherit;font-weight:700;cursor:pointer;background:var(--card);color:var(--brand);border:1.5px solid var(--brand)}
+.btn.primary{background:var(--brand);color:#fff}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:#fff}
+.btn:disabled{opacity:.45;cursor:default}
+.q{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.qno{font-size:13px;font-weight:700;color:var(--brand);letter-spacing:.02em}
+.ctx{white-space:pre-line;background:var(--cream);border-radius:12px;padding:12px 14px;margin:10px 0;font-size:15px}
+.stem{font-size:16.5px;margin:8px 0 14px}
+.fig svg{width:100%;height:auto;max-height:260px;display:block}
+.ops{display:grid;gap:8px}
+.ops.img{grid-template-columns:repeat(5,minmax(0,1fr))}
+.op{display:flex;gap:10px;align-items:flex-start;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;font:inherit;cursor:pointer;color:inherit}
+.op .L{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:var(--cream);color:var(--brand)}
+.op.on{border-color:var(--brand);background:#FBEFF1}
+.op.on .L{background:var(--brand);color:#fff}
+.ops.img .op{flex-direction:column;align-items:center;padding:6px}
+.ops.img .op svg{width:100%;height:auto}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.bar .sp{flex:1}
+.nav{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin-top:16px}
+.nav button{height:38px;border-radius:9px;border:1px solid var(--line);background:#fff;font:inherit;font-size:13px;cursor:pointer}
+.nav .a{background:var(--brand);color:#fff;border-color:var(--brand)}
+.nav .r{background:var(--gold-2);border-color:var(--gold)}
+.nav .c{outline:2px solid var(--ink)}
+.score{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-radius:20px;padding:20px}
+.score .big{font-size:40px;font-weight:900;line-height:1}
+.subs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:14px}
+.sub{background:rgba(255,255,255,.12);border-radius:14px;padding:10px 12px}
+.sub b{font-size:22px}
+.pill{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px}
+.pill.ok{background:#DDF3E7;color:var(--ok)}.pill.bad{background:#FBE1DE;color:var(--bad)}
+.rv{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:10px}
+.rv .k{font-size:14px;margin-top:6px}
+.pb{background:var(--cream);border-radius:10px;padding:10px 12px;margin-top:8px;font-size:14.5px}
+.promo{margin-top:26px;background:var(--cream);border:1px solid var(--gold-2);border-radius:16px;padding:16px}
+@media print{body>*{display:none!important}}
+</style>
+</head>
+<body>
+<header><div class="w"><img src="../img/icon.png" alt=""><div><b id="hT">Simulasi CAT Buku Siap SKD</b><small id="hS">Pembaca buku Siap SKD CPNS 2026</small></div><span id="timer"></span></div></header>
+<main id="app"></main>
+<script>
+(function(){
+var L='ABCDE', app=document.getElementById('app'), tEl=document.getElementById('timer');
+var DAFTAR=[['TWK',[['2','Bab 2 Nasionalisme'],['3','Bab 3 Integritas'],['4','Bab 4 Bela Negara'],['5','Bab 5 Empat Konsensus Kebangsaan'],['6','Bab 6 Bahasa Indonesia']]],
+ ['TIU',[['7','Bab 7 Kemampuan Verbal'],['8','Bab 8 Kemampuan Numerik'],['9','Bab 9 Kemampuan Figural']]],
+ ['TKP',[['10','Bab 10 Pelayanan Publik'],['11','Bab 11 Jejaring Kerja'],['12','Bab 12 Sosial Budaya'],['13','Bab 13 Teknologi Informasi dan Komunikasi'],['14','Bab 14 Profesionalisme'],['15','Bab 15 Anti Radikalisme']]],
+ ['Try Out',[['to1','Try Out SKD 1 (110 soal, 100 menit)'],['to2','Try Out SKD 2 (110 soal, 100 menit)']]]];
+var AMBANG={TWK:65,TIU:80,TKP:166};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
+function put(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function del(k){try{localStorage.removeItem(k)}catch(e){}}
+['copy','cut','contextmenu','selectstart','dragstart'].forEach(function(ev){document.addEventListener(ev,function(e){e.preventDefault()})});
+document.addEventListener('keydown',function(e){if((e.ctrlKey||e.metaKey)&&/^[acps]$/i.test(e.key))e.preventDefault()});
+var b=new URLSearchParams(location.search).get('b');
+if(!b){home();return;}
+var D,S,key='buku-skd-'+b,tick;
+fetch('data/'+encodeURIComponent(b)+'.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){D=d;start()}).catch(function(){app.innerHTML='<p>Latihan tidak ditemukan. <a href="./">Lihat daftar latihan</a>.</p>'});
+
+function home(){
+  var h='<h1>Simulasi CAT pembaca buku</h1><p class="muted">Pilih bab yang sedang Anda pelajari. Soal di sini sama dengan Latihan Bab dan Try Out di buku, dikerjakan dalam format CAT: satu soal per layar, waktu berjalan, dan nilai keluar otomatis.</p>';
+  DAFTAR.forEach(function(g){h+='<h2>'+g[0]+'</h2><div class="grid">'+g[1].map(function(x){return '<a class="card" href="?b='+x[0]+'"><b>'+esc(x[1])+'</b><small>Mulai simulasi</small></a>'}).join('')+'</div>'});
+  h+=promo(); app.innerHTML=h;
+}
+function promo(){return '<div class="promo"><b>Ingin latihan lebih banyak?</b><p class="muted" style="margin:6px 0 10px">Aplikasi Siap SKD 2026 berisi materi interaktif, latihan per sesi, dan tiga paket simulasi SKD dengan soal berbeda dari buku.</p><a class="btn gold" href="../">Lihat aplikasi Siap SKD</a></div>'}
+function start(){
+  document.getElementById('hT').textContent=D.judul;
+  var old=get(key);
+  if(old&&old.done){S=old;result();return;}
+  if(old&&old.end>Date.now()){S=old;exam();return;}
+  app.innerHTML='<h1>'+esc(D.judul)+'</h1><div class="card"><p style="margin:0 0 6px"><b>'+D.soal.length+' soal</b> &middot; waktu '+D.menit+' menit</p><p class="muted" style="margin:0">Jawaban tersimpan di perangkat ini. Saat waktu habis, jawaban dikumpulkan otomatis. Kunci dan pembahasan tampil setelah selesai.</p></div><div class="bar"><button class="btn primary" id="go">Mulai</button><a class="btn" href="./">Pilih bab lain</a></div>';
+  document.getElementById('go').onclick=function(){S={ans:{},rg:{},cur:0,end:Date.now()+D.menit*60000};put(key,S);exam()};
+}
+function exam(){
+  tEl.style.display='block';clearInterval(tick);
+  tick=setInterval(function(){var s=Math.max(0,Math.round((S.end-Date.now())/1000));tEl.textContent=Math.floor(s/60)+':'+('0'+s%60).slice(-2);if(s<=0)finish()},500);
+  draw();
+}
+function draw(){
+  var i=S.cur,q=D.soal[i],my=S.ans[i],img=!!q.f,h='<div class="q"><div class="qno">SOAL '+(i+1)+' DARI '+D.soal.length+(q.sec?' &middot; '+q.sec:'')+'</div>';
+  if(q.c)h+='<div class="ctx">'+esc(q.c)+'</div>';
+  h+='<div class="stem">'+esc(q.q)+'</div>';
+  if(q.f&&q.f.s)h+='<div class="fig">'+q.f.s+'</div>';
+  h+='<div class="ops'+(img?' img':'')+'">'+q.o.map(function(t,j){return '<button class="op'+(my===j?' on':'')+'" data-j="'+j+'"><span class="L">'+L[j]+'</span>'+(img?q.f.o[j]:'<span>'+esc(t)+'</span>')+'</button>'}).join('')+'</div>';
+  h+='<div class="bar"><button class="btn" id="pv"'+(i?'':' disabled')+'>Sebelumnya</button><button class="btn" id="rg">'+(S.rg[i]?'Batal ragu':'Ragu-ragu')+'</button><span class="sp"></span>'+(i<D.soal.length-1?'<button class="btn primary" id="nx">Berikutnya</button>':'<button class="btn gold" id="fn">Selesai</button>')+'</div></div>';
+  h+='<div class="nav">'+D.soal.map(function(_,j){return '<button data-n="'+j+'" class="'+(S.ans[j]!=null?'a ':'')+(S.rg[j]?'r ':'')+(j===i?'c':'')+'">'+(j+1)+'</button>'}).join('')+'</div>';
+  h+='<div class="bar"><span class="sp"></span><button class="btn" id="fn2">Kumpulkan jawaban</button></div>';
+  app.innerHTML=h;
+  app.querySelectorAll('.op').forEach(function(el){el.onclick=function(){var j=+el.dataset.j;if(S.ans[i]===j)delete S.ans[i];else S.ans[i]=j;put(key,S);draw()}});
+  app.querySelectorAll('.nav button').forEach(function(el){el.onclick=function(){S.cur=+el.dataset.n;put(key,S);draw()}});
+  var g=function(id,f){var e=document.getElementById(id);if(e)e.onclick=f};
+  g('pv',function(){S.cur--;put(key,S);draw()});g('nx',function(){S.cur++;put(key,S);draw()});
+  g('rg',function(){S.rg[i]=!S.rg[i];put(key,S);draw()});
+  var ask=function(){var k=D.soal.length-Object.keys(S.ans).length;if(confirmBox(k))finish()};
+  g('fn',ask);g('fn2',ask);
+}
+function confirmBox(k){return k===0||window.confirm('Masih ada '+k+' soal kosong. Kumpulkan sekarang?')}
+function nilai(q,j){if(j==null)return 0;if(q.s)return q.s[j];return L[j]===q.k?5:0}
+function finish(){clearInterval(tick);tEl.style.display='none';S.done=true;put(key,S);result()}
+function result(){
+  var tot=0,max=0,per={};
+  D.soal.forEach(function(q,i){var v=nilai(q,S.ans[i]);tot+=v;max+=5;var s=q.sec||(q.s?'TKP':'PG');per[s]=per[s]||{v:0,m:0};per[s].v+=v;per[s].m+=5});
+  var h='<div class="score"><div class="muted" style="color:#F3DCE1">'+esc(D.judul)+'</div><div class="big">'+tot+' <span style="font-size:18px;font-weight:600">dari '+max+'</span></div>';
+  if(D.soal[0].sec){h+='<div class="subs">'+['TWK','TIU','TKP'].map(function(s){var p=per[s]||{v:0,m:0},ok=p.v>=AMBANG[s];return '<div class="sub">'+s+'<br><b>'+p.v+'</b> / '+p.m+'<br><span class="pill '+(ok?'ok':'bad')+'">'+(ok?'Memenuhi':'Belum')+' ambang '+AMBANG[s]+'</span></div>'}).join('')+'</div>'}
+  h+='</div><div class="bar"><button class="btn primary" id="ul">Ulangi</button><a class="btn" href="./">Pilih bab lain</a></div><h2>Pembahasan</h2>';
+  D.soal.forEach(function(q,i){var my=S.ans[i],v=nilai(q,my);
+    h+='<div class="rv"><div class="qno">SOAL '+(i+1)+' &middot; '+(my==null?'Tidak dijawab':'Jawaban Anda '+L[my])+' &middot; nilai '+v+'</div>';
+    if(q.c)h+='<div class="ctx">'+esc(q.c)+'</div>';
+    h+='<div class="stem" style="margin-bottom:6px">'+esc(q.q)+'</div>';
+    if(q.f){if(q.f.s)h+='<div class="fig">'+q.f.s+'</div>';h+='<div class="ops img">'+q.f.o.map(function(o,j){return '<div class="op'+(my===j?' on':'')+'"><span class="L">'+L[j]+'</span>'+o+'</div>'}).join('')+'</div>'}
+    else h+='<div class="k">'+q.o.map(function(t,j){return L[j]+'. '+esc(t)+(q.s?' <b>(skor '+q.s[j]+')</b>':'')}).join('<br>')+'</div>';
+    h+='<div class="pb"><b>'+(q.s?'Skor tertinggi: '+L[q.s.indexOf(5)]:'Kunci: '+q.k)+'.</b> '+esc(q.b)+'</div></div>'});
+  h+=promo(); app.innerHTML=h; window.scrollTo(0,0);
+  document.getElementById('ul').onclick=function(){del(key);start()};
+}
+})();
+</script>
+</body>
+</html>
