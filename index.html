@@ -142,6 +142,10 @@ h2{font-size:30px;line-height:1.2;margin:6px 0 10px;letter-spacing:-.02em}
 .help{display:flex;align-items:center;justify-content:space-between;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin-top:16px}
 .help b{display:block}.help span{color:var(--muted);font-size:14px}.help .btn{margin:0;flex:none}
 @media (max-width:860px){.mitra,.help{flex-direction:column;align-items:stretch}}
+.ajak{margin-top:18px;background:linear-gradient(150deg,#8A2439,var(--brand-2));color:#fff;border-radius:20px;padding:20px 18px;text-align:center}
+.ajak .ai{width:48px;height:48px;border-radius:14px;background:var(--gold-2);color:var(--brand);display:grid;place-items:center;margin:0 auto 10px}.ajak .ai svg{width:26px;height:26px}
+.ajak>b{display:block;font-size:18px;margin-bottom:6px}.ajak p{color:#fff!important;opacity:.92;margin:0 0 14px!important;font-size:14.5px}.ajak p b{color:var(--gold-2)!important}
+.ajak .btn{width:100%}
 /* faq */
 .faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:10px}
 .faq summary{cursor:pointer;font-weight:800;font-size:16px;list-style:none;display:flex;justify-content:space-between;gap:10px}
@@ -286,7 +290,13 @@ footer b{color:#fff}
       <h3>Pesanan diterima</h3>
       <p id="doneT"></p>
       <p class="small">Simpan nomor pesanan Anda. Admin akan menghubungi Anda melalui WhatsApp.</p>
-      <a class="btn wa" href="https://wa.me/628987195658?text=Halo%20Admin%20Siap%20SKD%2C%20saya%20sudah%20mengirim%20pesanan." target="_blank" rel="noopener">Hubungi Admin (0898-7195-658)</a>
+      <a class="btn wa" href="https://wa.me/628987195658?text=Halo%20Admin%20Siap%20SKD%2C%20saya%20sudah%20mengirim%20pesanan." target="_blank" rel="noopener">Hubungi Admin via WhatsApp</a>
+      <div class="ajak">
+        <span class="ai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3 3 0 0 1 0 6M18 14.5c1.9.8 3 2.7 3 5.5"/></svg></span>
+        <b>Mau penghasilan tambahan?</b>
+        <p>Setelah kode akses Anda aktif, daftarkan diri sebagai <b>Mitra Siap SKD</b>. Dapatkan komisi <b>20% (Rp15.000)</b> untuk setiap teman yang membeli dengan kode referal Anda, ditransfer setiap pekan.</p>
+        <a class="btn" href="mitra/" target="_blank" rel="noopener">Lihat Program Mitra</a>
+      </div>
     </div>
   </div>
 </div></section>
@@ -381,7 +391,7 @@ var ATAS_NAMA_BRI = 'a.n. Enden Suhila';     // nama pemilik rekening BRI
       if(!r||!r.ok) throw new Error((r&&r.err)||'Pesanan gagal dikirim.');
       $('doneT').innerHTML='Terima kasih, <b></b>. Nomor pesanan Anda <b>#'+r.no+'</b>. Setelah pembayaran diverifikasi, kode akses dikirim ke WhatsApp <b></b>.';
       var bs=$('doneT').querySelectorAll('b'); bs[0].textContent=r.nama; bs[2].textContent=r.wa;
-      $('ofm').hidden=true; $('odone').hidden=false; $('odone').scrollIntoView({behavior:'smooth',block:'center'});
+      $('ofm').hidden=true; $('odone').hidden=false; var fl=document.querySelector('.float'); if(fl) fl.style.display='none'; $('odone').scrollIntoView({behavior:'smooth',block:'center'});
     }).catch(function(e){
       btn.disabled=false; btn.textContent='Kirim Pesanan';
       msg(e.message==='Failed to fetch'?'Tidak dapat terhubung. Periksa koneksi internet, lalu coba lagi.':e.message);
