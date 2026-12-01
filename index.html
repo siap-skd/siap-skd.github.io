@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7A1F33">
+<title>Siap SKD 2026 · Aplikasi Materi &amp; Latihan CAT CPNS</title>
+<meta name="description" content="Aplikasi Android untuk persiapan SKD CPNS 2026: materi TIU, TWK, TKP lengkap dengan diagram, 191 soal latihan per sesi, dan 3 paket simulasi CAT SKD. Harga spesial Rp75.000.">
+<meta property="og:title" content="Siap SKD 2026 · Materi & Latihan CAT CPNS">
+<meta property="og:description" content="Materi lengkap, latihan per sesi, dan simulasi CAT SKD 2026. Harga spesial Rp75.000 (normal Rp250.000).">
+<meta property="og:image" content="img/icon.png">
+<link rel="icon" href="img/icon.png">
+<style>
+:root{--brand:#7A1F33;--brand-2:#56142A;--gold:#C9962B;--gold-2:#E8C170;--gold-soft:#FBF1DC;--ink:#1F1A1C;--muted:#6B6266;--bg:#F7F3F1;--card:#fff;--line:#ECE3DE;--ok:#1F7A4D}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.55}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+/* bar atas */
+.nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:10px;height:60px}
+.nav img{width:36px;height:36px;border-radius:10px}
+.nav b{flex:1;font-size:16px;letter-spacing:-.01em}
+.nav a.pill{background:var(--brand);color:#fff;text-decoration:none;font-weight:800;font-size:14px;padding:9px 16px;border-radius:999px}
+/* hero */
+.hero{background:linear-gradient(155deg,#8A2439 0%,var(--brand) 45%,var(--brand-2) 100%);color:#fff;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(232,193,112,.35),rgba(232,193,112,0) 70%)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;padding-top:46px;padding-bottom:56px;position:relative}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--gold-2);color:var(--brand);font-weight:800;font-size:13px;padding:7px 13px;border-radius:999px}
+.hero h1{font-size:40px;line-height:1.12;margin:16px 0 12px;letter-spacing:-.025em}
+.hero h1 span{color:var(--gold-2)}
+.hero p.lead{font-size:16.5px;opacity:.92;margin:0 0 22px;max-width:520px}
+.price{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap;margin-bottom:22px}
+.price s{font-size:20px;opacity:.7}
+.price strong{font-size:46px;line-height:1;letter-spacing:-.02em;color:#fff}
+.price em{font-style:normal;background:rgba(255,255,255,.16);font-size:13px;font-weight:700;padding:5px 10px;border-radius:999px;margin-bottom:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--gold-2);color:var(--brand);font-weight:900;font-size:16px;padding:15px 26px;border-radius:16px;text-decoration:none;border:0;cursor:pointer;box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.btn:active{transform:scale(.98)}
+.btn.dark{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(122,31,51,.25)}
+.btn[aria-disabled="true"]{opacity:.55;pointer-events:none}
+.mini{font-size:13px;opacity:.8;margin-top:12px}
+.phones{position:relative;height:440px}
+.ph{position:absolute;width:200px;border-radius:28px;border:7px solid #1d1416;background:#1d1416;box-shadow:0 30px 60px rgba(0,0,0,.35);overflow:hidden}
+.ph img{display:block;width:100%;height:390px;object-fit:cover;object-position:top;border-radius:20px}
+.ph.a{left:50%;transform:translateX(-50%);top:0;z-index:3}
+.ph.b{left:4%;top:44px;transform:rotate(-8deg);z-index:2;opacity:.95}
+.ph.c{right:4%;top:44px;transform:rotate(8deg);z-index:2;opacity:.95}
+/* angka */
+.stats{margin-top:-30px;position:relative;z-index:4}
+.stats .row{background:var(--card);border-radius:22px;box-shadow:0 16px 40px rgba(86,20,42,.12);display:grid;grid-template-columns:repeat(4,1fr);padding:18px 10px}
+.stats div{text-align:center;padding:6px}
+.stats strong{display:block;font-size:28px;color:var(--brand);letter-spacing:-.02em}
+.stats span{font-size:13px;color:var(--muted)}
+section.blk{padding:56px 0 8px}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+h2{font-size:30px;line-height:1.2;margin:6px 0 10px;letter-spacing:-.02em}
+.sub{color:var(--muted);margin:0 0 26px;max-width:640px;font-size:16px}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.fc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.fc .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,var(--gold),var(--gold-2));color:var(--brand);margin-bottom:12px}
+.fc .ic.m{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff}
+.fc .ic svg{width:24px;height:24px}
+.fc b{display:block;font-size:17px;margin-bottom:4px}
+.fc p{margin:0;font-size:14.5px;color:var(--muted)}
+.subj{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.sj{background:linear-gradient(150deg,#FFFDF9,var(--gold-soft));border:1px solid #EFDDB4;border-radius:20px;padding:18px}
+.sj b{font-size:18px;color:var(--brand)}
+.sj small{display:block;color:var(--muted);font-size:13px;margin-bottom:8px}
+.sj ul{margin:0;padding-left:18px;font-size:14.5px}
+.sj li{margin:3px 0}
+/* langkah */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:s}
+.st{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;position:relative}
+.st:before{counter-increment:s;content:counter(s);width:38px;height:38px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:900;margin-bottom:12px}
+.st b{display:block;font-size:17px;margin-bottom:4px}
+.st p{margin:0;font-size:14.5px;color:var(--muted)}
+/* bayar */
+.pay{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
+.pay>*{min-width:0}
+.bill{background:var(--card);border-radius:24px;box-shadow:0 16px 40px rgba(86,20,42,.1);padding:22px;border:1px solid var(--line)}
+.bill .tot{display:flex;justify-content:space-between;align-items:center;background:var(--gold-soft);border-radius:16px;padding:14px 16px;margin-bottom:16px}
+.bill .tot span{font-size:14px;color:#6B4A10;font-weight:700}
+.bill .tot strong{font-size:26px;color:var(--brand)}
+.bill .tot s{font-size:14px;color:var(--muted);margin-right:8px}
+.acc{display:flex;align-items:center;gap:14px;border:1.5px solid var(--line);border-radius:16px;padding:14px;margin-bottom:10px}
+.acc .bk{flex:0 0 58px;height:42px;border-radius:10px;display:grid;place-items:center;font-weight:900;font-size:15px;color:#fff}
+.acc .bk.bsi{background:#00A39D}.acc .bk.bri{background:#00529C}
+.acc .tx{flex:1;min-width:0}
+.acc .tx small{display:block;color:var(--muted);font-size:12.5px}
+.acc .tx b{font-size:18px;overflow-wrap:anywhere;letter-spacing:.04em;font-variant-numeric:tabular-nums}
+.acc .tx i{display:block;font-style:normal;font-size:12.5px;color:var(--muted)}
+.copy{border:1.5px solid var(--brand);background:#fff;color:var(--brand);font-weight:800;font-size:13px;padding:8px 12px;border-radius:10px;cursor:pointer;white-space:nowrap}
+.copy.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.note{font-size:13.5px;color:var(--muted);margin:10px 2px 0}
+.order{background:linear-gradient(150deg,#8A2439,var(--brand-2));color:#fff;border-radius:24px;padding:24px;position:relative;overflow:hidden}
+.order:after{content:"";position:absolute;right:-60px;bottom:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(232,193,112,.3),rgba(232,193,112,0) 70%)}
+.order h3{margin:0 0 6px;font-size:22px}
+.order p{margin:0 0 14px;opacity:.9;font-size:15px}
+.order ul{margin:0 0 18px;padding-left:20px;font-size:14.5px;opacity:.95}
+.order li{margin:4px 0}
+.order .btn{width:100%;position:relative;z-index:1}
+.ofm,.odone{background:var(--card);border-radius:24px;box-shadow:0 16px 40px rgba(86,20,42,.1);border:1px solid var(--line);overflow:hidden}
+.oh{background:linear-gradient(150deg,#8A2439,var(--brand-2));color:#fff;padding:18px 20px}
+.oh h3{margin:0 0 2px;font-size:20px}.oh p{margin:0;opacity:.88;font-size:14px}
+.ob{padding:18px 20px 20px;display:grid;gap:14px}
+.f{display:grid;gap:6px;font-size:14px}
+.f>span{font-weight:800;color:#3A1220}.f em{font-style:normal;font-weight:500;color:var(--muted)}
+.f input:not([type=radio]):not([type=file]){font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#FCFAF9;outline:none;width:100%}
+.f input:focus{border-color:var(--brand);background:#fff}
+.f small{color:var(--muted);font-size:12.5px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.seg label{cursor:pointer;position:relative}.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg b{display:block;text-align:center;padding:12px;border:1.5px solid var(--line);border-radius:12px;font-size:15px;background:#FCFAF9}
+.seg input:checked+b{border-color:var(--brand);background:#F7ECEA;color:var(--brand)}
+.drop{display:flex;align-items:center;gap:12px;border:2px dashed #E2C9BF;border-radius:14px;padding:14px;cursor:pointer;background:#FFFCFA}
+.drop.has{border-style:solid;border-color:var(--ok);background:#F2FAF5}
+.drop .di{flex:0 0 42px;height:42px;border-radius:12px;background:var(--gold-soft);color:var(--brand);display:grid;place-items:center}
+.drop .di svg{width:22px;height:22px}
+.drop .dt{flex:1;min-width:0;display:grid}.drop .dt b{font-size:14.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.drop .dt small{color:var(--muted);font-size:12.5px}
+.drop img{width:52px;height:52px;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+.agree{display:flex;gap:10px;font-size:14px;align-items:flex-start;line-height:1.45}.agree input{margin-top:3px;width:18px;height:18px;accent-color:var(--brand)}
+.omsg{margin:0;min-height:20px;font-size:13.5px;color:#A12B2B;text-align:center}.omsg.info{color:var(--muted)}
+.ofm .btn{width:100%}
+.ofm .btn[disabled]{opacity:.6}
+.odone{padding:28px 22px;text-align:center}
+.odone .ok{width:72px;height:72px;border-radius:50%;background:#E6F4EC;color:var(--ok);display:grid;place-items:center;margin:0 auto 14px}
+.odone .ok svg{width:36px;height:36px}
+.odone h3{margin:0 0 8px;font-size:22px}.odone p{margin:0 0 10px;color:var(--muted)}.odone p b{color:var(--ink)}.odone .small{font-size:13.5px}
+/* faq */
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:800;font-size:16px;list-style:none;display:flex;justify-content:space-between;gap:10px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";color:var(--brand);font-size:22px;line-height:1}
+.faq details[open] summary:after{content:"–"}
+.faq p{margin:10px 0 0;color:var(--muted);font-size:15px}
+footer{margin-top:60px;background:#2A1218;color:#E9D9DD;padding:30px 0 calc(30px + env(safe-area-inset-bottom));font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{color:#fff}
+.float{position:fixed;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:20;display:none}
+.float .btn{width:100%}
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr;padding-top:30px;padding-bottom:50px;gap:10px}
+  .hero h1{font-size:31px}
+  .price strong{font-size:40px}
+  .phones{height:330px;margin-top:6px}
+  .ph{width:150px;border-width:5px;border-radius:22px}
+  .ph img{height:290px;border-radius:16px}
+  .stats .row{grid-template-columns:repeat(2,1fr);row-gap:6px}
+  .feat,.subj,.steps,.pay{grid-template-columns:minmax(0,1fr)}
+  .acc{padding:12px;gap:10px}.acc .bk{flex-basis:46px;height:38px;font-size:13px}
+  .acc .tx b{font-size:16px;letter-spacing:.01em}
+  .bill{padding:16px}.bill .tot{flex-direction:column;align-items:flex-start;gap:2px}
+  h2{font-size:25px}
+  section.blk{padding-top:42px}
+  .float{display:block}
+  footer{padding-bottom:110px}
+}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="wrap"><img src="img/icon.png" alt=""><b>Siap SKD 2026</b><a class="pill" href="#pesan">Pesan</a></div></nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="badge">★ Harga spesial · Hemat 70%</span>
+      <h1>Belajar SKD CPNS 2026 <span>dalam satu aplikasi</span></h1>
+      <p class="lead">Materi TIU, TWK, dan TKP yang mudah dipahami, 191 soal latihan per sesi, dan 3 paket simulasi CAT SKD (330 soal) sesuai kisi-kisi terbaru.</p>
+      <div class="price"><s>Rp250.000</s><strong>Rp75.000</strong><em>sekali bayar</em></div>
+      <a class="btn" href="#pesan">Pesan Sekarang <span aria-hidden="true">→</span></a>
+      <p class="mini">Aplikasi Android · Sesuai KepmenPANRB Nomor 674 Tahun 2026</p>
+    </div>
+    <div class="phones" aria-hidden="true">
+      <div class="ph b"><img src="img/materi.jpg" alt=""></div>
+      <div class="ph c"><img src="img/soal.jpg" alt=""></div>
+      <div class="ph a"><img src="img/beranda.jpg" alt=""></div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap stats"><div class="row">
+  <div><strong>16</strong><span>topik materi</span></div>
+  <div><strong>521</strong><span>soal latihan &amp; simulasi</span></div>
+  <div><strong>3</strong><span>paket simulasi SKD</span></div>
+  <div><strong>2026</strong><span>kisi-kisi terbaru</span></div>
+</div></div>
+
+<section class="blk"><div class="wrap">
+  <div class="eyebrow">Isi aplikasi</div>
+  <h2>Semua yang Anda butuhkan untuk lolos ambang batas</h2>
+  <p class="sub">Ambang batas CPNS 2026: TWK 65, TIU 80, dan TKP 166. Siap SKD membantu Anda memahami materinya, lalu mengujinya seperti ujian sungguhan.</p>
+  <div class="feat">
+    <div class="fc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4z"/><path d="M20 4h-6a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h7z"/></svg></span><b>Materi lengkap dan jelas</b><p>119 bagian bacaan dengan diagram, tabel, tips, dan jebakan yang sering muncul. Nyaman dibaca di HP.</p></div>
+    <div class="fc"><span class="ic m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg></span><b>84 contoh soal di materi</b><p>Contoh soal di sela bacaan: ketuk jawaban, langsung tahu benar atau salah beserta pembahasannya. Soal TKP menampilkan skor 1–5 tiap pilihan.</p></div>
+    <div class="fc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></span><b>3 paket simulasi SKD</b><p>Tiga paket berbeda, masing-masing 110 soal dalam 100 menit. Hasil per subtes dan per aspek, kesimpulan ambang batas, dan laporan PDF berisi pembahasan setiap soal.</p></div>
+    <div class="fc"><span class="ic m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h11a4 4 0 0 1 4 4v10H8a4 4 0 0 1-4-4z"/><path d="M8 9h6M8 13h4"/></svg></span><b>191 soal latihan per sesi</b><p>14 paket latihan per subtes dan aspek dengan skor, kunci jawaban, dan pembahasan setelah selesai.</p></div>
+    <div class="fc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg></span><b>Pantau kemajuan</b><p>Tanda bagian yang sudah dibaca dan bilah kemajuan membantu Anda belajar teratur sampai tuntas.</p></div>
+    <div class="fc"><span class="ic m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><b>Sesuai aturan 2026</b><p>Mengikuti kisi-kisi dan nilai ambang batas SKD CPNS 2026 dari KepmenPANRB Nomor 674 Tahun 2026.</p></div>
+  </div>
+  <div class="subj">
+    <div class="sj"><b>TIU</b><small>Tes Intelegensia Umum</small><ul><li>Verbal: silogisme, induktif, analitis</li><li>Numerik: berhitung, deret, soal cerita</li><li>Figural: analogi, serial, matriks</li></ul></div>
+    <div class="sj"><b>TWK</b><small>Tes Wawasan Kebangsaan</small><ul><li>Nasionalisme dan integritas</li><li>Bela negara</li><li>Empat konsensus dan Bahasa Indonesia</li></ul></div>
+    <div class="sj"><b>TKP</b><small>Tes Karakteristik Pribadi</small><ul><li>Pelayanan publik dan jejaring kerja</li><li>Sosial budaya dan adaptasi TIK</li><li>Profesionalisme dan anti radikalisme</li></ul></div>
+  </div>
+</div></section>
+
+<section class="blk"><div class="wrap">
+  <div class="eyebrow">Cara memesan</div>
+  <h2>Tiga langkah mudah</h2>
+  <div class="steps">
+    <div class="st"><b>Transfer Rp75.000</b><p>Bayar ke salah satu rekening BSI atau BRI di bawah, lalu simpan bukti transfernya.</p></div>
+    <div class="st"><b>Isi formulir pemesanan</b><p>Lengkapi data diri dan unggah bukti transfer langsung di halaman ini.</p></div>
+    <div class="st"><b>Terima kode akses</b><p>Setelah pembayaran diverifikasi, admin mengirimkan kode akses dan tautan unduh aplikasi ke WhatsApp Anda.</p></div>
+  </div>
+</div></section>
+
+<section class="blk" id="pesan"><div class="wrap">
+  <div class="eyebrow">Pembayaran</div>
+  <h2>Pesan Siap SKD 2026</h2>
+  <p class="sub">Transfer sesuai nominal, lalu isi formulir di bawah ini dengan melampirkan bukti transfer.</p>
+  <div class="pay">
+    <div class="bill">
+      <div class="tot"><span>Total pembayaran</span><div><s>Rp250.000</s><strong>Rp75.000</strong></div></div>
+      <div class="acc"><span class="bk bsi">BSI</span><div class="tx"><small>Bank Syariah Indonesia</small><b>7098077183</b><i id="anBsi"></i></div><button class="copy" data-copy="7098077183">Salin</button></div>
+      <div class="acc"><span class="bk bri">BRI</span><div class="tx"><small>Bank Rakyat Indonesia</small><b>732801029379530</b><i id="anBri"></i></div><button class="copy" data-copy="732801029379530">Salin</button></div>
+      <p class="note">Pastikan nominal transfer Rp75.000 dan simpan bukti transfer (tangkapan layar atau foto struk).</p>
+    </div>
+    <form class="ofm" id="ofm" novalidate>
+      <div class="oh"><h3>Formulir pemesanan</h3><p>Sudah transfer? Lengkapi data berikut.</p></div>
+      <div class="ob">
+        <label class="f"><span>Nama lengkap</span><input id="oNama" autocomplete="name" maxlength="80" placeholder="Nama Anda"></label>
+        <label class="f"><span>Nomor WhatsApp</span><input id="oWa" inputmode="tel" autocomplete="tel" maxlength="16" placeholder="08xxxxxxxxxx"><small>Kode akses dikirim ke nomor ini.</small></label>
+        <label class="f"><span>Email <em>(opsional)</em></span><input id="oEmail" type="email" autocomplete="email" maxlength="100" placeholder="nama@email.com"></label>
+        <div class="f"><span>Transfer ke bank</span><div class="seg" role="radiogroup"><label><input type="radio" name="oBank" value="BSI"><b>BSI</b></label><label><input type="radio" name="oBank" value="BRI"><b>BRI</b></label></div></div>
+        <label class="f"><span>Nama pemilik rekening pengirim</span><input id="oPengirim" maxlength="80" placeholder="Sesuai nama di bukti transfer"></label>
+        <div class="f"><span>Bukti transfer</span>
+          <label class="drop" id="drop"><input type="file" id="oFile" accept="image/jpeg,image/png,image/webp,application/pdf" hidden>
+            <span class="di"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg></span>
+            <span class="dt" id="dropT"><b>Pilih foto atau PDF</b><small>Tangkapan layar atau foto struk, maks. 6 MB</small></span>
+            <img id="prev" alt="" hidden>
+          </label>
+        </div>
+        <label class="agree"><input type="checkbox" id="oSetuju"> <span>Saya sudah mentransfer <b>Rp75.000</b> dan data di atas benar.</span></label>
+        <p class="omsg" id="oMsg" role="status"></p>
+        <button class="btn dark" id="oGo" type="submit">Kirim Pesanan</button>
+      </div>
+    </form>
+    <div class="odone" id="odone" hidden>
+      <div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <h3>Pesanan diterima</h3>
+      <p id="doneT"></p>
+      <p class="small">Simpan nomor pesanan Anda. Admin akan menghubungi Anda melalui WhatsApp.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="blk faq"><div class="wrap">
+  <div class="eyebrow">Pertanyaan umum</div>
+  <h2>Ada pertanyaan?</h2>
+  <details><summary>Bagaimana saya menerima aplikasinya?</summary><p>Setelah pembayaran diverifikasi, admin mengirimkan tautan unduh aplikasi dan kode akses ke nomor WhatsApp yang Anda isi di formulir.</p></details>
+  <details><summary>Apakah bisa dicoba dulu sebelum membeli?</summary><p>Bisa. Tanpa kode akses, aplikasi berjalan dalam mode pratinjau: Anda dapat membaca bagian awal setiap topik materi. Kode akses membuka seluruh materi, latihan per sesi, dan simulasi SKD.</p></details>
+  <details><summary>Apakah perlu membayar lagi setiap bulan?</summary><p>Tidak. Harga Rp75.000 dibayar satu kali.</p></details>
+  <details><summary>Aplikasi ini untuk HP apa?</summary><p>Aplikasi tersedia untuk HP Android. Materi dan latihan membutuhkan koneksi internet saat mengerjakan latihan dan simulasi.</p></details>
+  <details><summary>Satu kode akses untuk berapa orang?</summary><p>Satu kode akses untuk satu pengguna. Mohon tidak membagikan kode Anda kepada orang lain.</p></details>
+</div></section>
+
+<footer><div class="wrap"><div><b>Siap SKD 2026</b><br>Materi &amp; Latihan CAT CPNS</div><div>Pelatihan Persiapan Tes CPNS 2026</div></div></footer>
+<div class="float"><a class="btn dark" href="#pesan">Pesan Rp75.000 <s style="opacity:.6;font-weight:600;font-size:13px">Rp250.000</s></a></div>
+
+<script>
+/* ===== PENGATURAN ===== */
+var SERVER_URL = 'https://script.google.com/macros/s/AKfycbzJBYsLu_eP4kBP0ktRfW_6JRUCf7ewtoUHLkdpvddTMEQIyFqEq3uMyscgaii_01AbCw/exec'; // server Apps Script aplikasi (pesanan masuk ke sheet "Pesanan")
+var ATAS_NAMA_BSI = 'a.n. Enden Suhila';     // nama pemilik rekening BSI, mis. 'a.n. Nama Pemilik'
+var ATAS_NAMA_BRI = 'a.n. Enden Suhila';     // nama pemilik rekening BRI
+/* ====================== */
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  if(ATAS_NAMA_BSI) $('anBsi').textContent=ATAS_NAMA_BSI;
+  if(ATAS_NAMA_BRI) $('anBri').textContent=ATAS_NAMA_BRI;
+  var FILE=null; // {mime, b64}
+  function msg(t,info){ $('oMsg').textContent=t; $('oMsg').className='omsg'+(info?' info':''); }
+  function kecilkan(file){ return new Promise(function(res,rej){
+    var fr=new FileReader();
+    fr.onerror=function(){ rej(new Error('File tidak bisa dibaca.')); };
+    if(file.type==='application/pdf'){
+      if(file.size>6*1024*1024) return rej(new Error('Ukuran PDF maksimal 6 MB.'));
+      fr.onload=function(){ res({mime:'application/pdf', b64:String(fr.result).split(',')[1], url:''}); }; fr.readAsDataURL(file); return;
+    }
+    fr.onload=function(){ var img=new Image(); img.onload=function(){
+        var M=1600, w=img.naturalWidth, h=img.naturalHeight, k=Math.min(1,M/Math.max(w,h)), c=document.createElement('canvas');
+        c.width=Math.round(w*k); c.height=Math.round(h*k); c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+        var u=c.toDataURL('image/jpeg',.82); res({mime:'image/jpeg', b64:u.split(',')[1], url:u});
+      }; img.onerror=function(){ rej(new Error('Format gambar tidak didukung. Gunakan JPG atau PNG.')); }; img.src=fr.result; };
+    fr.readAsDataURL(file);
+  }); }
+  $('oFile').onchange=function(){
+    var f=this.files&&this.files[0]; if(!f) return;
+    msg('Menyiapkan file…',true);
+    kecilkan(f).then(function(r){ FILE=r; msg('');
+      $('drop').classList.add('has'); $('dropT').innerHTML='<b></b><small>Ketuk untuk mengganti</small>'; $('dropT').querySelector('b').textContent=f.name;
+      if(r.url){ $('prev').src=r.url; $('prev').hidden=false; } else $('prev').hidden=true;
+    }).catch(function(e){ FILE=null; msg(e.message); });
+  };
+  $('ofm').onsubmit=function(e){
+    e.preventDefault();
+    var bank=(document.querySelector('input[name=oBank]:checked')||{}).value||'';
+    var d={ action:'pesan', nama:$('oNama').value.trim(), wa:$('oWa').value.replace(/\D/g,''), email:$('oEmail').value.trim(), bank:bank, pengirim:$('oPengirim').value.trim() };
+    if(d.nama.length<3) return msg('Nama lengkap wajib diisi.');
+    if(d.wa.length<10) return msg('Nomor WhatsApp belum benar.');
+    if(!bank) return msg('Pilih bank tujuan transfer.');
+    if(d.pengirim.length<3) return msg('Nama pemilik rekening pengirim wajib diisi.');
+    if(!FILE) return msg('Unggah bukti transfer terlebih dahulu.');
+    if(!$('oSetuju').checked) return msg('Centang pernyataan bahwa Anda sudah mentransfer.');
+    d.mime=FILE.mime; d.bukti=FILE.b64;
+    var btn=$('oGo'); btn.disabled=true; btn.textContent='Mengirim pesanan…'; msg('Mohon tunggu, sedang mengunggah bukti transfer.',true);
+    fetch(SERVER_URL,{method:'POST',body:JSON.stringify(d)}).then(function(r){return r.json()}).then(function(r){
+      if(!r||!r.ok) throw new Error((r&&r.err)||'Pesanan gagal dikirim.');
+      $('doneT').innerHTML='Terima kasih, <b></b>. Nomor pesanan Anda <b>#'+r.no+'</b>. Setelah pembayaran diverifikasi, kode akses dikirim ke WhatsApp <b></b>.';
+      var bs=$('doneT').querySelectorAll('b'); bs[0].textContent=r.nama; bs[2].textContent=r.wa;
+      $('ofm').hidden=true; $('odone').hidden=false; $('odone').scrollIntoView({behavior:'smooth',block:'center'});
+    }).catch(function(e){
+      btn.disabled=false; btn.textContent='Kirim Pesanan';
+      msg(e.message==='Failed to fetch'?'Tidak dapat terhubung. Periksa koneksi internet, lalu coba lagi.':e.message);
+    });
+  };
+  function salin(t){ if(navigator.clipboard&&window.isSecureContext) return navigator.clipboard.writeText(t).catch(function(){ return lama(t); }); return lama(t); }
+  function lama(t){ var a=document.createElement('textarea'); a.value=t; a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select(); try{document.execCommand('copy')}catch(e){} a.remove(); return Promise.resolve(); }
+  document.querySelectorAll('.copy').forEach(function(b){ b.onclick=function(){ salin(b.getAttribute('data-copy')).then(function(){ b.textContent='Tersalin'; b.classList.add('ok'); setTimeout(function(){ b.textContent='Salin'; b.classList.remove('ok'); },1800); }); }; });
+})();
+</script>
+</body>
+</html>
