@@ -129,6 +129,13 @@ h2{font-size:30px;line-height:1.2;margin:6px 0 10px;letter-spacing:-.02em}
 .odone h3{margin:0 0 8px;font-size:22px}.odone p{margin:0 0 10px;color:var(--muted)}.odone p b{color:var(--ink)}.odone .small{font-size:13.5px}
 .cta2{display:flex;gap:12px;flex-wrap:wrap}
 .btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6);box-shadow:none}
+.vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+.vc{background:#fff;border:1px solid #eadfd8;border-radius:18px;padding:12px;box-shadow:0 6px 18px rgba(80,20,30,.06)}
+.vc video{display:block;width:100%;border-radius:12px;background:#2a1418;aspect-ratio:9/16;object-fit:contain}
+.vc.wide{grid-column:1/-1}.vc.wide video{aspect-ratio:16/9;max-width:760px;margin:0 auto}
+.vc b{display:block;margin:10px 2px 2px;font-size:16px}.vc small{display:block;margin:0 2px;color:#6b5a5f;font-size:13.5px}
+.vlink{display:inline-block;margin-top:10px;font-weight:700;font-size:14.5px;color:#7A1F33;text-decoration:none}
+@media (max-width:860px){.vids{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:420px){.vids{gap:10px}.vc{padding:8px}}
 .dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .dc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px;box-shadow:0 10px 30px rgba(86,20,42,.07)}
 .dh{display:flex;gap:12px;align-items:center;margin-bottom:14px}.dh b{display:block;font-size:18px}.dh small{color:var(--muted);font-size:13px}
@@ -214,14 +221,28 @@ footer b{color:#fff}
       <div class="dh"><span class="di a"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 9.48l1.84-3.18a.38.38 0 0 0-.66-.38l-1.86 3.22a11.4 11.4 0 0 0-9.84 0L5.22 5.92a.38.38 0 0 0-.66.38L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg></span><div><b>Android</b><small>HP dan tablet Android 5.1 ke atas</small></div></div>
       <a class="btn dark" href="https://github.com/siap-skd/siap-skd.github.io/releases/download/unduh/Siap-SKD.apk">Unduh APK</a>
       <ol><li>Buka file <b>Siap-SKD.apk</b> yang terunduh.</li><li>Jika diminta, izinkan <b>Instal aplikasi tidak dikenal</b> untuk browser atau pengelola file.</li><li>Ketuk <b>Instal</b>, lalu buka aplikasinya.</li></ol>
+      <a class="vlink" href="#video">▶ Lihat video cara instal di Android</a>
     </div>
     <div class="dc">
       <div class="dh"><span class="di w"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5l7.5-1v7H3zM11.5 4.4L21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.4z"/></svg></span><div><b>Windows</b><small>Laptop/PC Windows 10 dan 11 (64-bit)</small></div></div>
       <a class="btn dark" href="https://github.com/siap-skd/siap-skd.github.io/releases/download/unduh/Siap-SKD-Setup.exe">Unduh untuk Windows</a>
       <ol><li>Jalankan <b>Siap-SKD-Setup.exe</b>.</li><li>Jika muncul "Windows protected your PC", klik <b>More info</b> lalu <b>Run anyway</b>.</li><li>Ikuti langkah instalasi sampai selesai.</li></ol>
+      <a class="vlink" href="#video">▶ Lihat video cara instal di Windows</a>
     </div>
   </div>
   <p class="note2">Satu kode akses dapat dipakai di dua perangkat milik Anda, misalnya HP dan laptop.</p>
+</div></section>
+
+<section class="blk" id="video"><div class="wrap">
+  <div class="eyebrow">Video panduan</div>
+  <h2>Lihat cara instal dan cara pakainya</h2>
+  <p class="sub">Tonton langsung di sini. Mulai dari video ringkas 1 menit, atau pilih panduan lengkap sesuai perangkat Anda.</p>
+  <div class="vids">
+    <div class="vc"><video controls playsinline preload="none" poster="video/ringkas.jpg" src="video/ringkas.mp4"></video><b>Ringkas 1 menit</b><small>Instal Android, Windows, dan cara pakai</small></div>
+    <div class="vc"><video controls playsinline preload="none" poster="video/instal-android.jpg" src="video/instal-android.mp4"></video><b>Instal di Android</b><small>Panduan lengkap · 52 detik</small></div>
+    <div class="vc"><video controls playsinline preload="none" poster="video/cara-pakai.jpg" src="video/cara-pakai.mp4"></video><b>Cara pakai aplikasi</b><small>Aktivasi, materi, latihan, simulasi · 1 menit 46 detik</small></div>
+    <div class="vc wide"><video controls playsinline preload="none" poster="video/instal-windows.jpg" src="video/instal-windows.mp4"></video><b>Instal di Windows</b><small>Panduan lengkap · 52 detik</small></div>
+  </div>
 </div></section>
 
 <section class="blk"><div class="wrap">
